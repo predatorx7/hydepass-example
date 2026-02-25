@@ -14,3 +14,5 @@ gem 'bigdecimal'
 gem 'logger'
 gem 'benchmark'
 gem 'mutex_m'
+# Added gem 'nkf' to provide kconv functionality which was removed from Ruby 3.4 standard library.
+gem 'nkf'
